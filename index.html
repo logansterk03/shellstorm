@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shellstorm by Poorman's Games</title>
+<meta name="description" content="Shellstorm: a roguelite crab shooter. Arm a crab, evolve wild claws and shells, and blast through the storm.">
+<meta property="og:title" content="Shellstorm">
+<meta property="og:description" content="Arm a crab, evolve wild claws and shells, and blast through a roguelite storm.">
+<meta property="og:image" content="img/banner.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #fff; --sea: #0b2233; --sea2: #12384f; --gold: #ffc846; --coral: #ff6b3d; --muted: rgba(255,255,255,.75); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--sea); color: var(--ink); font: 17px/1.6 Nunito, system-ui, sans-serif; }
+  a { color: var(--gold); }
+  .hero { position: relative; min-height: 78vh; display: flex; align-items: flex-end; background: url(img/story_1.jpg) center/cover; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,34,51,.15) 30%, var(--sea) 100%); }
+  .hero .in { position: relative; z-index: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 16px 48px; }
+  h1 { font: 400 clamp(56px, 12vw, 120px)/0.95 "Lilita One", sans-serif; margin: 0; color: var(--gold);
+       text-shadow: 0 5px 0 #5a1e0a, 0 10px 30px rgba(0,0,0,.6); }
+  .tag { font: 400 clamp(20px, 3.4vw, 30px) "Lilita One", sans-serif; margin: 10px 0 26px; text-shadow: 0 2px 8px #000; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 14px; font: 400 22px "Lilita One", sans-serif; text-decoration: none;
+         color: #fff; background: linear-gradient(#ff8a4d, var(--coral)); box-shadow: 0 5px 0 #a8361a; }
+  .btn.alt { background: rgba(255,255,255,.12); box-shadow: 0 5px 0 rgba(0,0,0,.3); color: var(--muted); }
+  section { max-width: 1080px; margin: 0 auto; padding: 48px 16px; }
+  h2 { font: 400 36px "Lilita One", sans-serif; color: var(--gold); margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: var(--sea2); border-radius: 18px; padding: 20px; }
+  .card h3 { font: 400 22px "Lilita One", sans-serif; margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .shots img { width: 100%; border-radius: 14px; display: block; aspect-ratio: 16/9; object-fit: cover; }
+  footer { text-align: center; padding: 36px 16px 48px; color: var(--muted); font-size: 15px; }
+  footer a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <h1>SHELLSTORM</h1>
+    <p class="tag">Arm a crab. Evolve. Survive the storm.</p>
+    <div class="btns">
+      <a class="btn" href="ITCH_URL">Play in your browser</a>
+      <span class="btn alt">Google Play: coming soon</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>A storm has been spinning for a hundred years</h2>
+  <p>You're one small crab with one small gun. Hop from island to island, crack open chests, and build a crab that gets more ridiculous with every run. Your build changes your body: stack fire rate and you sprout robo arms holding extra guns, pile on armor and your shell grows spikes and plates.</p>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card"><h3>Evolve as you play</h3><p>Claws, legs, eyes, shell and guts all change with your upgrades. You can read a build at a glance.</p></div>
+    <div class="card"><h3>36 islands per run</h3><p>Sunny shallows, a frozen reef and a volcanic trench, with a boss at the end of each, and dave at the very end.</p></div>
+    <div class="card"><h3>Pick your path</h3><p>Every portal shows the challenge ahead. Trial islands add a twist and pay out a double chest.</p></div>
+    <div class="card"><h3>One-thumb friendly</h3><p>Auto-aim and auto-fire on phones, or full twin-stick control if you like.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/story_2.jpg" alt="Crabs charging across the beach">
+    <img src="img/story_3.jpg" alt="A crab evolving in a lightning storm">
+    <img src="img/story_4.jpg" alt="The lighthouse keeper's island">
+  </div>
+</section>
+
+<footer>
+  <div>Shellstorm © 2026 Poorman's Games</div>
+  <div><a href="privacy.html">Privacy policy</a> <a href="mailto:poormansgamesstudio@gmail.com">poormansgamesstudio@gmail.com</a></div>
+</footer>
+</body>
+</html>
